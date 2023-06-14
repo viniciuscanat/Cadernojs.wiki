@@ -33,6 +33,36 @@ Para
 Dentro das tags body
 
 
-     <button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>
+     <button type="button" id="time">texto do botão</button> 
+
 
      <p id="demo">Texto do paragrafo</p> 
+
+
+#passo 6. adicionar uma função chamada onclick para que quando o botão seja clicado ele exibe a data e a hora
+esse é o código apenas com html
+
+#Passo 1. será necessário fazer as mesmas coisas até o passo 4 do código passado
+
+#Passo 2. Dentro do body será necessário colocar o código
+
+     <button type="button" id="time" onclick="time()">texto do botão</button> 
+
+     <p id="demo">Texto do paragrafo</p>
+
+
+#Passo 3. No final do do body antes de fechar a tag coloque o código 
+     <script src="java.js"></script>
+
+Para linkar o java script com o html
+
+#Passo 4 dentro do java script coloque o código
+ 
+     function time() {
+
+     document.getElementById("new").innerHTML = Date();
+
+     }
+
+
+A diferença desse código com o anterior é que esse é feito em 2 arquivos ao invés de 1
