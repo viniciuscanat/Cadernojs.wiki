@@ -18,3 +18,6 @@ Escreva html:5 e aperte o botão enter e irá formar esse código simples
     
      </body>
      </html>
+
+
+#Passo 4 mude o <html lang="en"> para <html lang="pt-br">
