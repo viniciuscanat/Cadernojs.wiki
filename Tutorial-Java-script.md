@@ -5,7 +5,7 @@ Será necessário algum aplicativo para programar o código exemplo: visual code
 Dentro do visual code crie um novo arquivo com o nome de index.html e salve em uma pasta com o mesmo nome
 
 #passo 3.
-Escreva html:5 e aperte o botão enter e irá formar esse código simples
+Escreva html:5 e aperte o botão Enter e irá formar esse código simples
 
      <!DOCTYPE html>
      <html lang="en">
@@ -28,3 +28,11 @@ Para
 
      <html lang="pt-br">
 
+
+#Passo 5.
+Dentro das tags body
+
+
+     <button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>
+
+     <p id="demo">Texto do paragrafo</p> 
