@@ -26,5 +26,5 @@ Escreva html:5 e aperte o botão enter e irá formar esse código simples
 
 Para
 
-     <html lang="en">
+     <html lang="pt-br">
 
