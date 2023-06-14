@@ -21,6 +21,10 @@ Escreva html:5 e aperte o botão enter e irá formar esse código simples
 
 
 #Passo 4 mude o
+
      <html lang="en">
+
 Para
+
      <html lang="en">
+
